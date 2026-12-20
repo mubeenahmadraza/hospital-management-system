@@ -64,7 +64,9 @@ The system manages patients, doctors, and appointments through a simple menu-dri
 
 ```
 hospital-management-system/
-├── main.cpp    # Complete source code
+├── main.cpp                                      # Complete source code
+├── Hospital-Management-System-Documentation.pdf  # Project documentation
+├── Hospital-Management-System-Presentation.pptx  # Presentation slides
 └── README.md
 ```
 
